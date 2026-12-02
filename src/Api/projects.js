@@ -4,6 +4,8 @@ import blogImg from '@/assets/images/blogs.png'
 import BetPlatformImg from '@/assets/images/online.png'
 import sellersmartImg from '@/assets/images/sellersmart.png'
 import mdBeautyParlourImg from '@/assets/images/mdbeautyparlour.png'
+import slimFileImg from '@/assets/images/slimfile.png'
+import cocuiImg from '@/assets/images/cocui.png'
 
 
 export const projects = [{
@@ -112,5 +114,39 @@ linkText: 'thepixplore.netlify.app'
     company: 'MD Beauty Parlour',
     year: 2026,
     linkText: 'mdbeautyparlour.com'
+    },
+  {
+    image: slimFileImg,
+    url:'https://useslimfile.netlify.app/',
+    title: 'SlimFile',
+    description: `A file compressor and converter that runs entirely in the browser — nothing is ever uploaded. PNG, JPEG, WebP, GIF, SVG and PDF each get a dedicated optimizer running in Web Workers via WASM codecs (mozjpeg, oxipng, libwebp), and every result is decoded and verified against the original before download; if it fails or isn't smaller, you keep the original. Offers lossless, visually lossless and strong compression modes, plus conversion between images, PDF, Word, Markdown, HTML, Excel, CSV and JSON. Covered by 127 Vitest unit tests and 15 Playwright end-to-end tests.`,
+    technology: [
+      'Vue 3',
+      'Pinia',
+      'Tailwind CSS',
+      'Vite',
+      'WebAssembly',
+      'Web Workers',
+    ],
+    company: '-',
+    year: 2026,
+    linkText: 'useslimfile.netlify.app'
+    },
+  {
+    image: cocuiImg,
+    url:'https://cocuniversityofibadan.org/',
+    title: 'Church of Christ, University of Ibadan',
+    description: `The public website and church management system for the Church of Christ, University of Ibadan, built on Congregation, an open-source platform for churches. Visitors find service times, watch live streams, browse teachings, events and the gallery, and register as members. Behind it, a role-based admin dashboard handles weekly attendance, finance (collections and expenses), the member register, lectureship, business meetings and all public site content, from one codebase backed by Firebase.`,
+    technology: [
+      'Nuxt 4',
+      'Vue 3',
+      'Pinia',
+      'Firebase',
+      'Tailwind CSS',
+      'Netlify',
+    ],
+    company: 'Church of Christ, UI',
+    year: 2026,
+    linkText: 'cocuniversityofibadan.org'
     },
   ]
